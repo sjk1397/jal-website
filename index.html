@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Japan Airlines - Book Your Flight to Seattle</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- JAL Header -->
+<div class="jal-header">
+  <div class="jal-header-content">
+    <div>
+      <div class="jal-logo">JAL</div>
+      <div class="jal-logo-sub">JAPAN AIRLINES</div>
+    </div>
+    <div class="jal-nav">
+      <a href="#">Book</a>
+      <a href="#">Manage</a>
+      <a href="#">Experience</a>
+      <a href="#">Mileage Bank</a>
+      <a href="#">Login</a>
+    </div>
+  </div>
+</div>
+
+<div class="container">
+
+  <!-- Booking Steps -->
+  <div class="booking-steps">
+    <div class="steps-track">
+      <div class="step active" id="step-search">
+        <div class="step-circle">1</div>
+        <div class="step-label">Search Flights</div>
+      </div>
+      <div class="step" id="step-select">
+        <div class="step-circle">2</div>
+        <div class="step-label">Select Flight</div>
+      </div>
+      <div class="step" id="step-customize">
+        <div class="step-circle">3</div>
+        <div class="step-label">AI Recommendations</div>
+      </div>
+      <div class="step" id="step-review">
+        <div class="step-circle">4</div>
+        <div class="step-label">Review &amp; Pay</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Personalization Banner -->
+  <div class="personalization-banner">
+    <div class="banner-icon">🎊</div>
+    <div class="banner-title">Welcome aboard, we're excited to have you fly with us!</div>
+    <div class="banner-text">
+      <strong>New to Japan Airlines</strong><br>
+      Based on your travel preferences, we've curated personalized recommendations to enhance your journey. Our AI-powered system suggests the right travel add-ons and destination experiences tailored just for you.
+    </div>
+  </div>
+
+  <!-- Flight Search -->
+  <div class="flight-search" id="searchSection">
+    <div class="search-title">Book Your Flight</div>
+    <div class="search-grid">
+      <div class="search-field">
+        <label class="search-label">From</label>
+        <input type="text" class="search-input" value="Tokyo (NRT)" readonly>
+      </div>
+      <div class="search-field">
+        <label class="search-label">To</label>
+        <input type="text" class="search-input" value="Seattle (SEA)" readonly>
+      </div>
+      <div class="search-field">
+        <label class="search-label">Departure</label>
+        <input type="text" class="search-input" value="June 15, 2026" readonly>
+      </div>
+    </div>
+    <button class="search-btn" id="searchBtn">Search Flights</button>
+  </div>
+
+  <!-- Flight Results -->
+  <div class="flight-results" id="flightResults">
+    <div class="results-header">
+      <div class="results-title">Available Flights</div>
+      <div class="results-subtitle">Tokyo (NRT) → Seattle (SEA) on June 15, 2026</div>
+    </div>
+
+    <div class="flight-card" data-flight-id="JAL066">
+      <div class="flight-header">
+        <div class="airline-info">
+          <div class="airline-logo">🛫</div>
+          <div>
+            <div class="airline-name">JAL 066</div>
+            <div style="font-size:11px;color:#2e844a">✓ Available for upgrade</div>
+          </div>
+        </div>
+        <div class="flight-price">
+          <div class="price-amount">¥89,800</div>
+          <div class="price-label">Economy Class</div>
+        </div>
+      </div>
+      <div class="flight-details">
+        <div class="flight-time">
+          <div class="time-large">14:30</div>
+          <div class="location">Tokyo NRT</div>
+        </div>
+        <div class="flight-duration">
+          <div class="duration-time">9h 30m</div>
+          <div class="duration-line"></div>
+          <div class="flight-stops">Direct</div>
+        </div>
+        <div class="flight-time">
+          <div class="time-large">08:00</div>
+          <div class="location">Seattle SEA</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- AI Recommendations -->
+  <div class="ai-recommendations" id="aiRecommendations">
+    <div class="ai-header">
+      <div class="ai-icon">🤖</div>
+      <div>
+        <div class="ai-title">AI-Powered Recommendations for You</div>
+        <div class="ai-subtitle">Personalized based on your travel preferences and Mileage Bank status</div>
+      </div>
+    </div>
+
+    <div class="section-heading">✈️ Essential Travel Add-ons</div>
+    <div class="recommendations-grid">
+
+      <div class="recommendation-card" data-rec-id="insurance" data-rec-price="3500" data-rec-category="travel-addon">
+        <div class="rec-badge">RECOMMENDED</div>
+        <div class="rec-icon">🛡️</div>
+        <div class="rec-title">Travel Protection Plan</div>
+        <div class="rec-desc">Comprehensive coverage for your international journey with 24/7 assistance</div>
+        <div class="rec-price">+¥3,500</div>
+        <ul class="rec-features">
+          <li>✓ Trip cancellation protection</li>
+          <li>✓ Medical emergency coverage (up to $100,000)</li>
+          <li>✓ Baggage loss/delay protection</li>
+          <li>✓ 24/7 bilingual emergency assistance</li>
+          <li>✓ COVID-19 coverage included</li>
+        </ul>
+        <div class="ai-reasoning">
+          <div class="reasoning-title">🧠 AI Reasoning</div>
+          <strong>Detected:</strong> First international flight<br>
+          <strong>Context:</strong> Travel insurance highly recommended for all international trips<br>
+          <strong>Recommendation:</strong> 94% of first-time travelers select this protection
+        </div>
+      </div>
+
+      <div class="recommendation-card" data-rec-id="extra-baggage" data-rec-price="4200" data-rec-category="travel-addon">
+        <div class="rec-icon">🧳</div>
+        <div class="rec-title">Extra Baggage Allowance</div>
+        <div class="rec-desc">Add one more checked bag (23kg) - perfect for extended stays or shopping</div>
+        <div class="rec-price">+¥4,200</div>
+        <ul class="rec-features">
+          <li>✓ Additional 23kg checked bag</li>
+          <li>✓ Pre-purchase saves ¥3,800 vs airport</li>
+          <li>✓ Priority baggage handling</li>
+          <li>✓ Flexible for return journey shopping</li>
+        </ul>
+        <div class="ai-reasoning">
+          <div class="reasoning-title">🧠 AI Reasoning</div>
+          <strong>Detected:</strong> First-time visitor to Seattle (shopping destination)<br>
+          <strong>Context:</strong> Most travelers need extra baggage for return journey<br>
+          <strong>Recommendation:</strong> Pre-purchase saves ¥3,800 vs airport counter
+        </div>
+      </div>
+
+      <div class="recommendation-card" data-rec-id="wifi" data-rec-price="2800" data-rec-category="travel-addon">
+        <div class="rec-icon">📶</div>
+        <div class="rec-title">Unlimited Wi-Fi Package</div>
+        <div class="rec-desc">Stay connected throughout your 9-hour flight with high-speed internet</div>
+        <div class="rec-price">+¥2,800</div>
+        <ul class="rec-features">
+          <li>✓ Unlimited high-speed internet</li>
+          <li>✓ Video streaming capable</li>
+          <li>✓ Stay connected with family</li>
+          <li>✓ Download entertainment &amp; maps</li>
+        </ul>
+        <div class="ai-reasoning">
+          <div class="reasoning-title">🧠 AI Reasoning</div>
+          <strong>Detected:</strong> First long-haul international flight (9h 30m)<br>
+          <strong>Context:</strong> Wi-Fi helps reduce travel anxiety and stay connected<br>
+          <strong>Recommendation:</strong> Essential for first-time international travelers
+        </div>
+      </div>
+
+    </div>
+
+    <div class="section-heading with-top-gap">🌟 Seattle Starter Packages (First-Time Visitors)</div>
+    <div class="recommendations-grid">
+
+      <div class="recommendation-card" data-rec-id="welcome-package" data-rec-price="12500" data-rec-category="destination-package">
+        <div class="rec-badge">BEST FOR BEGINNERS</div>
+        <div class="rec-icon">🎒</div>
+        <div class="rec-title">First-Timer Welcome Package</div>
+        <div class="rec-desc">Everything you need for a stress-free first visit to Seattle</div>
+        <div class="rec-price">+¥12,500</div>
+        <ul class="rec-features">
+          <li>✓ Airport meet &amp; greet (Japanese speaker)</li>
+          <li>✓ Shared shuttle to downtown hotels</li>
+          <li>✓ US prepaid SIM card (7-day data)</li>
+          <li>✓ Seattle guidebook (Japanese)</li>
+          <li>✓ 24/7 travel assistance hotline</li>
+        </ul>
+        <div class="ai-reasoning">
+          <div class="reasoning-title">🧠 AI Reasoning</div>
+          <strong>Detected:</strong> First international trip + arriving in unfamiliar city<br>
+          <strong>Context:</strong> Meet &amp; greet reduces first-time travel anxiety by 78%<br>
+          <strong>Recommendation:</strong> Essential support bundle for new travelers
+        </div>
+      </div>
+
+      <div class="recommendation-card" data-rec-id="mustsee-pass" data-rec-price="16800" data-rec-category="destination-package">
+        <div class="rec-badge">MOST POPULAR</div>
+        <div class="rec-icon">🏙️</div>
+        <div class="rec-title">Must-See Seattle Pass (2-Day)</div>
+        <div class="rec-desc">Hassle-free access to Seattle's top 3 attractions with Japanese audio guides</div>
+        <div class="rec-price">+¥16,800</div>
+        <ul class="rec-features">
+          <li>✓ Space Needle (skip-the-line)</li>
+          <li>✓ Pike Place Market guided tour (Japanese)</li>
+          <li>✓ Seattle Waterfront sightseeing</li>
+          <li>✓ All transportation included</li>
+          <li>✓ Japanese audio guide &amp; map app</li>
+        </ul>
+        <div class="ai-reasoning">
+          <div class="reasoning-title">🧠 AI Reasoning</div>
+          <strong>Detected:</strong> First-time visitor + short stay duration<br>
+          <strong>Context:</strong> 89% of first-time travelers choose top 3 attractions<br>
+          <strong>Recommendation:</strong> Saves 3+ hours of planning, Japanese support included
+        </div>
+      </div>
+
+      <div class="recommendation-card" data-rec-id="student-essentials" data-rec-price="9800" data-rec-category="destination-package">
+        <div class="rec-icon">🎓</div>
+        <div class="rec-title">Student Essentials Bundle</div>
+        <div class="rec-desc">Budget-friendly package with practical essentials for students moving abroad</div>
+        <div class="rec-price">+¥9,800</div>
+        <ul class="rec-features">
+          <li>✓ US bank account setup assistance</li>
+          <li>✓ Local SIM card + setup help</li>
+          <li>✓ Public transport pass (7-day)</li>
+          <li>✓ Student discount card activation</li>
+          <li>✓ Housing search support (first week)</li>
+        </ul>
+        <div class="ai-reasoning">
+          <div class="reasoning-title">🧠 AI Reasoning</div>
+          <strong>Detected:</strong> Student profile + long-term stay (study abroad)<br>
+          <strong>Context:</strong> Students need practical setup help, not tourist attractions<br>
+          <strong>Recommendation:</strong> Budget-friendly essentials save time &amp; money in first week
+        </div>
+      </div>
+
+    </div>
+
+    <!-- AI Assistant Chat -->
+    <div class="ai-assistant-section" id="aiAssistant">
+      <div class="ai-assistant-header">
+        <div class="ai-assistant-icon">💬</div>
+        <div class="ai-assistant-title">
+          <h3>JAL AI Assistant</h3>
+          <p>Ask me anything about your selected recommendations</p>
+        </div>
+      </div>
+      <div class="chat-container" id="chatContainer">
+        <div class="chat-message">
+          <div class="chat-avatar agent">🤖</div>
+          <div class="chat-bubble agent">Hi! I noticed you're considering some travel add-ons and destination packages. I can help answer any questions about baggage policies, upgrades, or recommendations. What would you like to know?</div>
+        </div>
+      </div>
+      <div class="typing-indicator" id="typingIndicator">
+        <div class="typing-dots"><span></span><span></span><span></span></div>
+        <span>AI is thinking...</span>
+      </div>
+      <div class="chat-suggestions" id="chatSuggestions">
+        <div class="suggestion-chip" data-question="What's included in the extra baggage allowance?">📦 Extra baggage details?</div>
+        <div class="suggestion-chip" data-question="Can I upgrade to Premium Economy later?">✈️ Upgrade options?</div>
+        <div class="suggestion-chip" data-question="Tell me more about the Travel Insurance coverage">🛡️ Insurance coverage?</div>
+        <div class="suggestion-chip" data-question="What's the WiFi package speed and data limit?">📶 WiFi details?</div>
+      </div>
+      <div class="chat-input-container">
+        <input type="text" class="chat-input" id="chatInput" placeholder="Ask about baggage, upgrades, or recommendations...">
+        <button class="chat-send-btn" id="chatSendBtn">Send</button>
+      </div>
+    </div>
+
+    <div class="continue-section">
+      <button class="continue-btn" id="continueBtn">Continue to Review &amp; Payment</button>
+    </div>
+  </div>
+
+  <!-- Booking Summary -->
+  <div class="booking-summary" id="bookingSummary">
+    <div class="summary-title">Booking Summary</div>
+
+    <div class="summary-section">
+      <div class="summary-label">Flight Details</div>
+      <div class="summary-item">
+        <span>JAL 066 - Economy Class</span>
+        <span>¥89,800</span>
+      </div>
+      <div class="summary-item">
+        <span>Tokyo (NRT) → Seattle (SEA)</span>
+        <span>June 15, 2026</span>
+      </div>
+    </div>
+
+    <div class="summary-section" id="travelAddonsSection" style="display:none">
+      <div class="summary-label">✈️ Travel Add-ons</div>
+      <div id="travelAddonsList"></div>
+    </div>
+
+    <div class="summary-section" id="destinationPackagesSection" style="display:none">
+      <div class="summary-label">🌟 Seattle Destination Packages</div>
+      <div id="destinationPackagesList"></div>
+    </div>
+
+    <div class="summary-section">
+      <div class="summary-total">
+        <span>Total Price</span>
+        <span id="totalPrice">¥89,800</span>
+      </div>
+      <div style="margin-top:2rem;text-align:center">
+        <button class="continue-btn" id="payBtn">Proceed to Payment</button>
+      </div>
+    </div>
+
+    <div class="ai-reasoning summary-impact">
+      <div class="reasoning-title">💡 Personalization Impact</div>
+      <strong>AI Decisioning increased booking value by <span id="upliftAmount">0%</span></strong><br>
+      Base ticket: ¥89,800 → Enhanced booking: <span id="enhancedTotal">¥89,800</span><br><br>
+      <strong>How AI Personalized This Journey:</strong><br>
+      ✓ Analyzed Mileage Bank profile (Gold status, preference for comfort)<br>
+      ✓ Detected flight characteristics (long-haul 9h 30m, departure time 14:30)<br>
+      ✓ Reviewed past booking behavior (Japanese cuisine interest)<br>
+      ✓ Evaluated real-time context (available upgrade inventory)<br>
+      ✓ Optimized recommendations for maximum customer value
+    </div>
+  </div>
+
+</div>
+
+<script src="recData.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

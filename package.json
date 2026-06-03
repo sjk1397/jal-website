@@ -1,0 +1,14 @@
+{
+  "name": "jal-website",
+  "version": "1.0.0",
+  "description": "Japan Airlines booking prototype with AI-powered recommendations and Data Cloud engagement tracking",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "license": "MIT"
+}
